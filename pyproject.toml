@@ -1,0 +1,27 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "keyntry"
+version = "0.1.0"
+description = "Keyword clustering tool: group keywords by topic and search intent, then find the pages your site is missing. Free Python CLI, no API key."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+keywords = ["keyword-research", "keyword-clustering", "seo", "content-strategy", "search-intent", "content-gap-analysis", "python", "cli"]
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/PRATKIG/keyntry"
+
+[project.scripts]
+keyntry = "keyntry.cli:main"
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
